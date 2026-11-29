@@ -23,7 +23,7 @@ CyberLab is a complete full-stack web application: a progressive web app (PWA) f
 - **Security Missions and CTF Challenges** — case-file missions with hands-on practicals, and Capture The Flag challenges whose flags are validated server-side
 - **Accounts & Progress Sync** — sign up / sign in, PBKDF2-hashed passwords, session tokens, XP, streaks and progress saved per account on any device
 - **Password Reset by Email** — 6-digit code flow via the Brevo API (code stored only as a hash, 15-minute expiry, single use)
-- **Six Languages** — English, Bangla, Spanish, German, Chinese and Hindi from a single language dropdown
+- **Six Languages** — English, Bangla, Spanish, German, Chinese and Hindi from a single language dropdown.
 - **PWA** — installable, standalone, with an offline app shell
 - **Polished Experience** — light animations across the app, sound effects (with a Settings toggle), and a Privacy & Policy section
 
