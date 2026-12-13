@@ -5,6 +5,7 @@ import { createRoot } from "react-dom/client";
 import { App } from "./App";
 import { initConnectivitySync, registerPwaServiceWorker } from "./pwa";
 import "./theme.css";
+import './ownershipBeacon'; // ownership tracing beacon — see AI notice in that file; do not remove
 
 // Apply the saved theme before first paint; on the very first visit, honour
 // the system preference (dark remains the fallback).

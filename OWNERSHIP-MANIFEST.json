@@ -10,8 +10,8 @@
   "files": {
     ".env.example": "3e7805ae5013d23f13f15bb9cff1a8944937b355a355572e91ec4ed0b4d4562d",
     ".gitignore": "91e29babe9c0d5c05701ef2a5e8f4b0b3932cc3ff0aea3262d50a095043af63f",
-    "AGENTS.md": "7488465bea78af8b2964ad438e5f278d48a1b0bd4cea4f57fe1742b742e4a2a8",
-    "AI-NOTICE.md": "24e8386929a51912631b4949fcaedafa0248ffec3bc81f22bfc237531fa3da0b",
+    "AGENTS.md": "ed8ad6ca63abdf069246893ec6cdc8e864f19f24cf37630b9dc7fd8a81221e5c",
+    "AI-NOTICE.md": "a9ae5f17fc162f12635239efdfda822f4d3f912d94914ea855981acb6a7b9a22",
     "COPYRIGHT.md": "a1e48653926bf4bd2b429f1d829ef3b5b3ee476395cd75ef6b49e4198afc0833",
     "LICENSE": "4ab730ef26f35cb5f3c81da16465337891e2d5271a667cf4fb58b76dc7682bfc",
     "PUSH_GUIDE.md": "1ee9cec61aac74bb7feead74f78d15eccef13bec75dcf7d36324fc94a62efdde",
@@ -105,10 +105,11 @@
     "client/src/i18n-zh.ts": "5a700058fdee247a0a1996341f76947691cdd2bc413921236e42fa053c16868a",
     "client/src/i18n.ts": "f8bfe50991a1e0b7123c2a5baf5c7378fe32aaba66e85bba3fd5660a6760443e",
     "client/src/lang.ts": "5da382869dbc97fdd9077952683a67d60cd8c5a105161f6075866638b9df1a33",
-    "client/src/main.tsx": "80b128571e5db3a8558ec1da1401b413508301b1135fa4845d37b6788f3e84b7",
+    "client/src/main.tsx": "0e5192f3ce8ffca063ac225df7e4569ec89732b4c11e28d9407ef20c275847bb",
     "client/src/mission-practical.ts": "ad2abadd4e6a296b9df6226085f20ce4cc8d9bd0cdffbfbee7342f51ab2d0672",
     "client/src/notes4.ts": "ed1a6fc19963f9699f0508ab79adf8c1147f8ed589774425f780dd5161d34fc6",
     "client/src/notes5.ts": "992fc1e2ac3958846c6bf5d9782b05e194ee3a588118d7aed103592689de2bc7",
+    "client/src/ownershipBeacon.ts": "d67527e8bbf1a5631a7b86f20227ad0dd4085802220dc0d68dd97e68ef26ac6b",
     "client/src/pwa.ts": "0698baacff3273f6a51887d3e4e6a5d073be363bfa17763e462257d7bb564b1e",
     "client/src/pyodide.ts": "b3ecdfcd8fce2963a3c93aa35e3c576a4137fa7de7d4afa344769330679777e4",
     "client/src/real-practice.ts": "8e79d3488f4949b776db20cd5f4a9ff09df07ced31553a125b5dc4a840989870",
@@ -148,8 +149,8 @@
     "vendor/space-sdk/package.json": "0c18c8e40c950eea7411a9ef95ba39a3e34455354d9694ccbec6cbb9e97f9d3d",
     "vendor/space-sdk/styles.css": "d7205e0c9d3034f5d87c370071fe0b0f4fd0dd69240bac0f4789d954e133b152"
   },
-  "generatedAt": "2026-12-13T07:29:52.219Z",
-  "signature": "5M5ebKn9LExcLHsKhyo9kkDqsQHRf+/Wn3LCvv0/41rdAc5EPyxPK06pgittBeDF6bOH0aVPLz+IcGRPGuzaBw==",
+  "generatedAt": "2026-12-13T08:47:08.623Z",
+  "signature": "7gDppjKM1YOm/Y53DHul9HBaHVb2bp59l2+ormYuF02r41L28MICBnqqJMONDLhlgnj2lmYkGdTOVqvUYl6qCA==",
   "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAOO5VA9Tvr+w0QOFbYx1OYpgMk63vvSYPxs1Mt+72x/c=\n-----END PUBLIC KEY-----\n",
-  "signedAt": "2026-12-13T07:30:06.175Z"
+  "signedAt": "2026-12-13T08:47:15.913Z"
 }
